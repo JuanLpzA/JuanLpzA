@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="150" viewBox="0 0 520 150" role="img" aria-label="Altoque">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#222b35"/><stop offset="1" stop-color="#303b47"/></linearGradient><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#fff" stroke-opacity=".06" fill="none"/></pattern></defs>
+<rect width="520" height="150" rx="15" fill="url(#b)"/><rect width="520" height="150" rx="15" fill="url(#g)"/>
+<rect x="20" y="25" width="100" height="100" rx="20" fill="#38bda7" fill-opacity=".13" stroke="#38bda7" stroke-opacity=".5"/>
+<g transform="translate(18 39)" stroke="#38bda7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M52 20c-14 0-23 10-23 23 0 16 23 38 23 38s23-22 23-38c0-13-9-23-23-23Z"/><circle cx="52" cy="43" r="8"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="140" y="68" font-size="29" font-weight="700" fill="#fff">Altoque</text><text x="141" y="98" font-size="17" fill="#38bda7">Innovación cívica</text></g>
+<path d="M485 20h17v17" stroke="#38bda7" stroke-width="2" opacity=".6" fill="none"/></svg>

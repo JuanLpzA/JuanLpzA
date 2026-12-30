@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="380" viewBox="0 0 1100 380" role="img" aria-labelledby="title desc">
+<title id="title">Juan Lopez · Desarrollo de software</title><desc id="desc">Portada de portafolio con un gato naranja geométrico y detalles de código.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171c24"/><stop offset="1" stop-color="#29313b"/></linearGradient>
+ <linearGradient id="fur" x2=".85" y2="1"><stop stop-color="#ffcc79"/><stop offset=".5" stop-color="#f59c43"/><stop offset="1" stop-color="#d96529"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#aab7c6" stroke-opacity=".085"/></pattern>
+</defs>
+<rect width="1100" height="380" rx="22" fill="url(#bg)"/>
+<rect width="1100" height="380" rx="22" fill="url(#grid)"/>
+<circle cx="890" cy="189" r="154" fill="#f99b42" opacity=".06"/>
+<circle cx="890" cy="189" r="144" fill="none" stroke="#f4a252" stroke-opacity=".22" stroke-dasharray="3 8"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <rect x="52" y="42" width="222" height="32" rx="16" fill="#352c25" stroke="#81532d"/>
+ <circle cx="70" cy="58" r="5" fill="#ffac56"/>
+ <text x="83" y="63" font-size="12" font-weight="700" letter-spacing="1.3" fill="#ffca88">PORTAFOLIO DIGITAL</text>
+ <text x="48" y="151" font-size="66" font-weight="700" letter-spacing="-2.5" fill="#f8f5ef">Juan Lopez</text>
+ <text x="53" y="198" font-size="25" font-weight="600" fill="#ffb45f">Desarrollo de software</text>
+ <text x="53" y="236" font-size="19" fill="#c0cad4">Aplicaciones web, backend y Android.</text>
+ <path d="M53 269H559" stroke="#47525e"/>
+ <text x="53" y="304" font-size="15" fill="#aab7c5" letter-spacing=".6">Aprendizaje continuo · Proyectos reales</text>
+</g>
+<g transform="translate(747 51)" stroke-linejoin="round">
+ <path d="M23 267Q35 209 142 207Q248 210 263 267Z" fill="#3b4651" stroke="#65717e" stroke-width="2"/>
+ <path d="M64 99L54 32Q53 22 65 28L116 61Q142 54 169 61L220 28Q232 22 230 36L222 101Q240 124 235 153Q227 205 143 220Q59 207 49 156Q43 123 64 99Z" fill="url(#fur)" stroke="#ffd196" stroke-width="2.5"/>
+ <path d="M65 43L72 87 104 66Z M217 43L181 66 212 87Z" fill="#a94e2f" opacity=".8"/>
+ <g fill="#b75422" opacity=".8"><path d="M119 61L127 91 137 58Z"/><path d="M141 57L147 88 157 59Z"/><path d="M163 61L165 86 176 64Z"/></g>
+ <path d="M81 143Q101 124 126 141M160 141Q183 124 207 143" fill="none" stroke="#533326" stroke-width="4" stroke-linecap="round"/>
+ <g fill="#202b35" fill-opacity=".88" stroke="#202b35" stroke-width="5">
+  <rect x="66" y="105" width="66" height="39" rx="12"/>
+  <rect x="154" y="105" width="66" height="39" rx="12"/>
+  <path d="M132 117Q143 110 154 117M66 115L55 110M220 115L231 110" fill="none"/>
+ </g>
+ <g stroke="#98adb9" stroke-width="2" opacity=".65"><path d="M78 113L91 113 78 126M166 113L179 113 166 126" fill="none"/></g>
+ <path d="M111 165Q143 148 175 165Q173 188 143 193Q113 188 111 165Z" fill="#ffd395"/>
+ <path d="M135 161Q143 156 151 161L143 169Z" fill="#6e3b30"/>
+ <path d="M143 169V177Q135 184 127 177M143 177Q151 184 159 177" fill="none" stroke="#71412c" stroke-width="2.5" stroke-linecap="round"/>
+ <g stroke="#834523" stroke-width="3" stroke-linecap="round"><path d="M53 148L76 154M51 159L75 165M231 148L208 154M234 159L209 165"/></g>
+ <path d="M113 217L143 238 174 217" fill="none" stroke="#efad63" stroke-width="3"/>
+</g>
+<path d="M0 369H1100V380H0Z" fill="#f39b45"/>
+</svg>

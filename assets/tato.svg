@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="150" viewBox="0 0 520 150" role="img" aria-label="Tato Almacén">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#222b35"/><stop offset="1" stop-color="#303b47"/></linearGradient><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#fff" stroke-opacity=".06" fill="none"/></pattern></defs>
+<rect width="520" height="150" rx="15" fill="url(#b)"/><rect width="520" height="150" rx="15" fill="url(#g)"/>
+<rect x="20" y="25" width="100" height="100" rx="20" fill="#f1a34c" fill-opacity=".13" stroke="#f1a34c" stroke-opacity=".5"/>
+<g transform="translate(18 39)" stroke="#f1a34c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M19 39L52 21 85 39 52 58Z M19 39V65L52 83 85 65V39 M52 58V83 M35 30L68 49"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="140" y="68" font-size="29" font-weight="700" fill="#fff">Tato Almacén</text><text x="141" y="98" font-size="17" fill="#f1a34c">Gestión de almacén</text></g>
+<path d="M485 20h17v17" stroke="#f1a34c" stroke-width="2" opacity=".6" fill="none"/></svg>
